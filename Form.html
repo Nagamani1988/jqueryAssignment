@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Data</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+Name: <input type="text" id="name"><br><br>
+
+Gender:
+<input type="radio" name="gender" value="Male">Male
+<input type="radio" name="gender" value="Female">Female<br><br>
+
+Designation:
+<select id="designation">
+    <option>Developer</option>
+    <option>Tester</option>
+</select><br><br>
+
+Address:<br>
+<textarea id="address"></textarea><br><br>
+
+<button id="btnDisplay">Display</button>
+
+<script>
+$("#btnDisplay").click(function () {
+    var data =
+        "Name: " + $("#name").val() +
+        "\nGender: " + $("input[name='gender']:checked").val() +
+        "\nDesignation: " + $("#designation").val() +
+        "\nAddress: " + $("#address").val();
+
+    var win = window.open();
+    win.document.write("<pre>" + data + "</pre>");
+});
+</script>
+
+</body>
+</html>

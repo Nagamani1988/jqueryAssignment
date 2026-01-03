@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Copy Div Content</title>
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<div id="div1">Hello from Div 1</div>
+<div id="div2" style="border:1px solid black; height:30px;"></div>
+<br><br>
+<button id="btnCopy">Copy</button>
+
+<script>
+$(document).ready(function () {
+    $("#btnCopy").click(function () {
+        $("#div2").html($("#div1").html());
+    });
+});
+</script>
+
+</body>
+</html>

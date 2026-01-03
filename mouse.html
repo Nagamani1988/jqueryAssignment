@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mouse Events</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<p id="text">Hover over me</p>
+
+<script>
+$("#text").mouseover(function () {
+    $(this).css("color", "red");
+}).mouseout(function () {
+    $(this).css("color", "black");
+});
+</script>
+
+</body>
+</html>

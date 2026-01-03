@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Textbox Focus</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<input type="text" placeholder="Focus here"><br><br>
+<input type="text" placeholder="Focus here">
+
+<script>
+$("input").focus(function () {
+    $(this).css({
+        "background-color": "lightyellow",
+        "border": "2px solid blue"
+    });
+});
+</script>
+
+</body>
+</html>

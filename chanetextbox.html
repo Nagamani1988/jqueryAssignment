@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Textbox Color</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<input type="text"><br><br>
+<input type="text"><br><br>
+<input type="text"><br><br>
+<button id="btnColor">Change Color</button>
+
+<script>
+$("#btnColor").click(function () {
+    $("input[type='text']").css("color", "blue");
+});
+</script>
+
+</body>
+</html>

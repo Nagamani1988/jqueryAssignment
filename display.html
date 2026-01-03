@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dropdown Value</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<select id="country">
+    <option>India</option>
+    <option>USA</option>
+    <option>UK</option>
+</select>
+<button id="btnShow">Show</button>
+
+<div id="result"></div>
+
+<script>
+$("#btnShow").click(function () {
+    $("#result").text($("#country").val());
+});
+</script>
+
+</body>
+</html>

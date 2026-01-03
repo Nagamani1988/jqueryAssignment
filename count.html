@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Count Elements</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<h1>Heading</h1>
+<p>Para 1</p>
+<p>Para 2</p>
+<div>Div</div>
+
+<button id="btnCount">Count</button>
+
+<script>
+$("#btnCount").click(function () {
+    alert(
+        "H1: " + $("h1").length +
+        "\nDiv: " + $("div").length +
+        "\nParagraphs: " + $("p").length
+    );
+});
+</script>
+
+</body>
+</html>
